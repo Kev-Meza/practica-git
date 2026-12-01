@@ -6,3 +6,4 @@ version-b
 -Crear mi cuenta de GitHb
 -Tareas a medias (borrador)
 Revisar documentacion de GitHub
+-Tarea de la compañera 2
