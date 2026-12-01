@@ -1,4 +1,7 @@
+HEAD
 # Lista de pendientes (version A)
+# Pendientes del proyecto (version B)
+version-b
 -Aprender Git:
 -Crear mi cuenta de GitHb
 -Tareas a medias (borrador)
