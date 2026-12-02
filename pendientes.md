@@ -12,3 +12,4 @@ HEAD
 -Tarea de la compañera 2
  2a2962d6fe3f244c60e5082ed9f1a7aaba280dd7
 ## Completar practica final de Git
+- Revisar practica final
